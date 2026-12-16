@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BoraGame - İletişim</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-icerik">
+            <a href="index.html" class="logo">Bora<span>Game</span></a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="oyunlar.html">Oyunlar</a></li>
+                    <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                    <li><a href="iletisim.html" class="aktif">İletişim</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="sayfa-baslik">
+        <div class="container">
+            <h1>İletişim</h1>
+            <p>Önerdiğiniz oyunları veya görüşlerinizi bizimle paylaşabilirsiniz.</p>
+        </div>
+    </section>
+
+    <main class="container bolum">
+        <h2 class="bolum-baslik">Bize Ulaşın</h2>
+        <div class="iletisim-duzen">
+            <div class="form-kutu">
+                <form action="#" method="post">
+                    <div class="form-grup">
+                        <label for="adsoyad">Adınız Soyadınız</label>
+                        <input type="text" id="adsoyad" name="adsoyad" placeholder="Örn: İsmail Türüt" required>
+                    </div>
+                    <div class="form-grup">
+                        <label for="eposta">E-posta Adresiniz</label>
+                        <input type="email" id="eposta" name="eposta" placeholder="ornek@eposta.com" required>
+                    </div>
+                    <div class="form-grup">
+                        <label for="oyun">İlgilendiğiniz Oyun</label>
+                        <select id="oyun" name="oyun">
+                            <option value="witcher3">The Witcher 3: Wild Hunt</option>
+                            <option value="rdr2">Red Dead Redemption 2</option>
+                            <option value="cyberpunk">Cyberpunk 2077</option>
+                            <option value="eldenring">Elden Ring</option>
+                            <option value="hades2">Hades II</option>
+                            <option value="bg3">Baldur's Gate 3</option>
+                        </select>
+                    </div>
+                    <div class="form-grup">
+                        <label for="mesaj">Mesajınız</label>
+                        <textarea id="mesaj" name="mesaj" placeholder="Oyun önerinizi veya sorunuzu yazınız..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Mesajı Gönder</button>
+                </form>
+            </div>
+
+            <div class="iletisim-bilgi">
+                <h3>İletişim Bilgileri</h3>
+                <p><strong>E-posta:</strong> iletisim@BoraGame.com</p>
+                <p><strong>Konum:</strong> İstanbul, Türkiye</p>
+                <p><strong>Şirket Sahibi:</strong> Uğur Bora AKŞİMŞEK</p>
+                <p style="margin-top: 20px;">
+                    Kataloğa eklenmesini istediğiniz yeni oyunları soldaki form üzerinden bize iletebilirsiniz.
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 BoraGame | Web Teknolojileri Dönem Ödevi</p>
+            <p>Sorularınız için <a href="iletisim.html">İletişim sayfasını</a> ziyaret edebilirsiniz.</p>
+        </div>
+    </footer>
+</body>
+</html>
